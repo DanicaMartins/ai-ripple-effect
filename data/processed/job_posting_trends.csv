@@ -1,0 +1,226 @@
+month,category,posting_index
+2020-02,Care & service,99.93
+2020-03,Care & service,95.02
+2020-04,Care & service,69.23
+2020-05,Care & service,62.72
+2020-06,Care & service,69.29
+2020-07,Care & service,78.56
+2020-08,Care & service,84.33
+2020-09,Care & service,89.04
+2020-10,Care & service,93.10
+2020-11,Care & service,95.17
+2020-12,Care & service,96.99
+2021-01,Care & service,100.52
+2021-02,Care & service,106.38
+2021-03,Care & service,113.20
+2021-04,Care & service,124.38
+2021-05,Care & service,130.47
+2021-06,Care & service,134.97
+2021-07,Care & service,140.55
+2021-08,Care & service,142.74
+2021-09,Care & service,150.11
+2021-10,Care & service,154.84
+2021-11,Care & service,157.98
+2021-12,Care & service,162.18
+2022-01,Care & service,162.20
+2022-02,Care & service,162.32
+2022-03,Care & service,163.27
+2022-04,Care & service,162.48
+2022-05,Care & service,162.87
+2022-06,Care & service,163.45
+2022-07,Care & service,162.19
+2022-08,Care & service,161.75
+2022-09,Care & service,160.18
+2022-10,Care & service,159.77
+2022-11,Care & service,159.59
+2022-12,Care & service,157.95
+2023-01,Care & service,155.98
+2023-02,Care & service,152.76
+2023-03,Care & service,150.51
+2023-04,Care & service,151.21
+2023-05,Care & service,149.62
+2023-06,Care & service,147.51
+2023-07,Care & service,143.82
+2023-08,Care & service,143.16
+2023-09,Care & service,142.74
+2023-10,Care & service,141.49
+2023-11,Care & service,139.42
+2023-12,Care & service,136.75
+2024-01,Care & service,134.06
+2024-02,Care & service,132.49
+2024-03,Care & service,132.08
+2024-04,Care & service,130.67
+2024-05,Care & service,128.49
+2024-06,Care & service,126.63
+2024-07,Care & service,124.76
+2024-08,Care & service,124.38
+2024-09,Care & service,123.87
+2024-10,Care & service,121.86
+2024-11,Care & service,120.33
+2024-12,Care & service,120.95
+2025-01,Care & service,119.70
+2025-02,Care & service,119.29
+2025-03,Care & service,117.91
+2025-04,Care & service,117.39
+2025-05,Care & service,116.29
+2025-06,Care & service,115.49
+2025-07,Care & service,114.99
+2025-08,Care & service,114.94
+2025-09,Care & service,114.38
+2025-10,Care & service,113.04
+2025-11,Care & service,112.08
+2025-12,Care & service,113.49
+2026-01,Care & service,113.01
+2026-02,Care & service,114.01
+2026-03,Care & service,113.07
+2026-04,Care & service,112.61
+2020-02,Knowledge work,100.12
+2020-03,Knowledge work,95.62
+2020-04,Knowledge work,66.05
+2020-05,Knowledge work,57.28
+2020-06,Knowledge work,59.92
+2020-07,Knowledge work,65.32
+2020-08,Knowledge work,68.93
+2020-09,Knowledge work,73.39
+2020-10,Knowledge work,78.98
+2020-11,Knowledge work,84.75
+2020-12,Knowledge work,89.36
+2021-01,Knowledge work,91.18
+2021-02,Knowledge work,98.38
+2021-03,Knowledge work,106.80
+2021-04,Knowledge work,115.60
+2021-05,Knowledge work,124.07
+2021-06,Knowledge work,131.07
+2021-07,Knowledge work,138.33
+2021-08,Knowledge work,145.67
+2021-09,Knowledge work,154.80
+2021-10,Knowledge work,162.65
+2021-11,Knowledge work,172.67
+2021-12,Knowledge work,180.55
+2022-01,Knowledge work,178.69
+2022-02,Knowledge work,186.67
+2022-03,Knowledge work,189.39
+2022-04,Knowledge work,187.84
+2022-05,Knowledge work,186.83
+2022-06,Knowledge work,181.33
+2022-07,Knowledge work,174.49
+2022-08,Knowledge work,167.66
+2022-09,Knowledge work,160.46
+2022-10,Knowledge work,154.90
+2022-11,Knowledge work,148.96
+2022-12,Knowledge work,141.99
+2023-01,Knowledge work,135.72
+2023-02,Knowledge work,129.24
+2023-03,Knowledge work,123.62
+2023-04,Knowledge work,120.86
+2023-05,Knowledge work,117.62
+2023-06,Knowledge work,112.78
+2023-07,Knowledge work,110.26
+2023-08,Knowledge work,108.71
+2023-09,Knowledge work,107.13
+2023-10,Knowledge work,105.10
+2023-11,Knowledge work,102.83
+2023-12,Knowledge work,101.25
+2024-01,Knowledge work,100.44
+2024-02,Knowledge work,99.79
+2024-03,Knowledge work,98.92
+2024-04,Knowledge work,97.55
+2024-05,Knowledge work,95.91
+2024-06,Knowledge work,95.11
+2024-07,Knowledge work,94.53
+2024-08,Knowledge work,94.24
+2024-09,Knowledge work,94.61
+2024-10,Knowledge work,93.18
+2024-11,Knowledge work,92.91
+2024-12,Knowledge work,93.18
+2025-01,Knowledge work,93.07
+2025-02,Knowledge work,90.37
+2025-03,Knowledge work,87.99
+2025-04,Knowledge work,85.10
+2025-05,Knowledge work,83.43
+2025-06,Knowledge work,84.15
+2025-07,Knowledge work,84.21
+2025-08,Knowledge work,85.02
+2025-09,Knowledge work,83.90
+2025-10,Knowledge work,83.90
+2025-11,Knowledge work,84.34
+2025-12,Knowledge work,85.47
+2026-01,Knowledge work,86.23
+2026-02,Knowledge work,87.84
+2026-03,Knowledge work,87.97
+2026-04,Knowledge work,86.04
+2020-02,Tech & Engineering,99.47
+2020-03,Tech & Engineering,94.25
+2020-04,Tech & Engineering,66.38
+2020-05,Tech & Engineering,60.10
+2020-06,Tech & Engineering,65.85
+2020-07,Tech & Engineering,73.58
+2020-08,Tech & Engineering,77.96
+2020-09,Tech & Engineering,81.05
+2020-10,Tech & Engineering,84.50
+2020-11,Tech & Engineering,88.88
+2020-12,Tech & Engineering,91.01
+2021-01,Tech & Engineering,94.46
+2021-02,Tech & Engineering,101.04
+2021-03,Tech & Engineering,109.56
+2021-04,Tech & Engineering,121.48
+2021-05,Tech & Engineering,129.98
+2021-06,Tech & Engineering,134.93
+2021-07,Tech & Engineering,138.91
+2021-08,Tech & Engineering,140.20
+2021-09,Tech & Engineering,144.92
+2021-10,Tech & Engineering,150.89
+2021-11,Tech & Engineering,158.91
+2021-12,Tech & Engineering,162.77
+2022-01,Tech & Engineering,161.62
+2022-02,Tech & Engineering,167.49
+2022-03,Tech & Engineering,170.46
+2022-04,Tech & Engineering,170.26
+2022-05,Tech & Engineering,171.47
+2022-06,Tech & Engineering,168.76
+2022-07,Tech & Engineering,165.26
+2022-08,Tech & Engineering,162.35
+2022-09,Tech & Engineering,161.51
+2022-10,Tech & Engineering,159.21
+2022-11,Tech & Engineering,157.62
+2022-12,Tech & Engineering,153.60
+2023-01,Tech & Engineering,148.91
+2023-02,Tech & Engineering,144.02
+2023-03,Tech & Engineering,141.52
+2023-04,Tech & Engineering,140.39
+2023-05,Tech & Engineering,138.36
+2023-06,Tech & Engineering,135.18
+2023-07,Tech & Engineering,133.85
+2023-08,Tech & Engineering,133.41
+2023-09,Tech & Engineering,131.99
+2023-10,Tech & Engineering,130.73
+2023-11,Tech & Engineering,129.51
+2023-12,Tech & Engineering,126.70
+2024-01,Tech & Engineering,123.52
+2024-02,Tech & Engineering,121.49
+2024-03,Tech & Engineering,120.56
+2024-04,Tech & Engineering,119.58
+2024-05,Tech & Engineering,116.74
+2024-06,Tech & Engineering,115.03
+2024-07,Tech & Engineering,113.73
+2024-08,Tech & Engineering,112.92
+2024-09,Tech & Engineering,112.84
+2024-10,Tech & Engineering,110.00
+2024-11,Tech & Engineering,109.37
+2024-12,Tech & Engineering,110.28
+2025-01,Tech & Engineering,110.09
+2025-02,Tech & Engineering,109.58
+2025-03,Tech & Engineering,107.54
+2025-04,Tech & Engineering,104.69
+2025-05,Tech & Engineering,103.08
+2025-06,Tech & Engineering,103.55
+2025-07,Tech & Engineering,103.96
+2025-08,Tech & Engineering,104.54
+2025-09,Tech & Engineering,103.97
+2025-10,Tech & Engineering,103.00
+2025-11,Tech & Engineering,103.68
+2025-12,Tech & Engineering,105.14
+2026-01,Tech & Engineering,106.15
+2026-02,Tech & Engineering,107.74
+2026-03,Tech & Engineering,107.71
+2026-04,Tech & Engineering,105.90

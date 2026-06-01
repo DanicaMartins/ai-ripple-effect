@@ -1,0 +1,45 @@
+{
+  "knowledge": [
+    "Accounting",
+    "Administrative Assistance",
+    "Banking & Finance",
+    "Data & Analytics",
+    "Human Resources",
+    "IT Infrastructure, Operations & Support",
+    "IT Systems & Solutions",
+    "Legal",
+    "Management",
+    "Marketing",
+    "Media & Communications",
+    "Project Management",
+    "Scientific Research & Development",
+    "Software Development"
+  ],
+  "care": [
+    "Cleaning & Sanitation",
+    "Community & Social Service",
+    "Customer Service",
+    "Education & Instruction",
+    "Food Preparation & Service",
+    "Hospitality & Tourism",
+    "Medical Information",
+    "Medical Technician",
+    "Nursing",
+    "Pharmacy",
+    "Physicians & Surgeons",
+    "Security & Public Safety"
+  ],
+  "tech": [
+    "Architecture",
+    "Arts & Entertainment",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Industrial Engineering",
+    "Installation & Maintenance",
+    "Loading & Stocking",
+    "Logistic Support",
+    "Production & Manufacturing",
+    "Retail",
+    "Sales"
+  ]
+}

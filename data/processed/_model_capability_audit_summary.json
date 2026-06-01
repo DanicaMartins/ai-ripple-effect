@@ -1,0 +1,508 @@
+{
+  "rows": 148,
+  "columns": 57,
+  "unique_models": 148,
+  "openai_strict": 119,
+  "anthropic_strict": 23,
+  "openai_including_collab": 125,
+  "anthropic_including_collab": 23,
+  "date_min": "2014-12-22 00:00:00+00:00",
+  "date_max": "2026-04-23 00:00:00+00:00",
+  "columns_list": [
+    "Model",
+    "Domain",
+    "Task",
+    "Organization",
+    "Authors",
+    "Publication date",
+    "Reference",
+    "Link",
+    "Citations",
+    "Notability criteria",
+    "Notability criteria notes",
+    "Parameters",
+    "Parameters notes",
+    "Training compute (FLOP)",
+    "Training compute notes",
+    "Training dataset size (total)",
+    "Dataset size notes",
+    "Training time (hours)",
+    "Training time notes",
+    "Training hardware",
+    "Approach",
+    "Confidence",
+    "Abstract",
+    "Epochs",
+    "WikiText and Penn Treebank data",
+    "Model accessibility",
+    "Country (of organization)",
+    "Base model",
+    "Finetune compute (FLOP)",
+    "Finetune compute notes",
+    "Hardware quantity",
+    "Hardware utilization (MFU)",
+    "Last modified",
+    "Training cloud compute vendor",
+    "Training data center",
+    "Archived links",
+    "Batch size",
+    "Batch size notes",
+    "Organization categorization",
+    "Foundation model",
+    "Training compute lower bound",
+    "Training compute upper bound",
+    "Training chip-hours",
+    "Training code accessibility",
+    "Accessibility notes",
+    "Possibly over 1e23 FLOP",
+    "Training compute cost (2023 USD)",
+    "Utilization notes",
+    "Numerical format",
+    "Frontier model",
+    "Training power draw (W)",
+    "Training compute estimation method",
+    "Hugging Face developer id",
+    "Post-training compute (FLOP)",
+    "Post-training compute notes",
+    "Hardware utilization (HFU)",
+    "Open model weights?"
+  ],
+  "dtypes": {
+    "Model": "object",
+    "Domain": "object",
+    "Task": "object",
+    "Organization": "object",
+    "Authors": "object",
+    "Publication date": "object",
+    "Reference": "object",
+    "Link": "object",
+    "Citations": "float64",
+    "Notability criteria": "object",
+    "Notability criteria notes": "object",
+    "Parameters": "float64",
+    "Parameters notes": "object",
+    "Training compute (FLOP)": "float64",
+    "Training compute notes": "object",
+    "Training dataset size (total)": "float64",
+    "Dataset size notes": "object",
+    "Training time (hours)": "float64",
+    "Training time notes": "object",
+    "Training hardware": "object",
+    "Approach": "object",
+    "Confidence": "object",
+    "Abstract": "object",
+    "Epochs": "float64",
+    "WikiText and Penn Treebank data": "object",
+    "Model accessibility": "object",
+    "Country (of organization)": "object",
+    "Base model": "object",
+    "Finetune compute (FLOP)": "float64",
+    "Finetune compute notes": "object",
+    "Hardware quantity": "float64",
+    "Hardware utilization (MFU)": "float64",
+    "Last modified": "object",
+    "Training cloud compute vendor": "object",
+    "Training data center": "float64",
+    "Archived links": "object",
+    "Batch size": "float64",
+    "Batch size notes": "object",
+    "Organization categorization": "object",
+    "Foundation model": "float64",
+    "Training compute lower bound": "float64",
+    "Training compute upper bound": "float64",
+    "Training chip-hours": "float64",
+    "Training code accessibility": "object",
+    "Accessibility notes": "object",
+    "Possibly over 1e23 FLOP": "float64",
+    "Training compute cost (2023 USD)": "float64",
+    "Utilization notes": "object",
+    "Numerical format": "object",
+    "Frontier model": "float64",
+    "Training power draw (W)": "float64",
+    "Training compute estimation method": "object",
+    "Hugging Face developer id": "float64",
+    "Post-training compute (FLOP)": "float64",
+    "Post-training compute notes": "float64",
+    "Hardware utilization (HFU)": "float64",
+    "Open model weights?": "object"
+  },
+  "missing_pct": {
+    "Model": 0.0,
+    "Domain": 1.35,
+    "Task": 2.03,
+    "Organization": 0.0,
+    "Authors": 52.03,
+    "Publication date": 0.0,
+    "Reference": 8.11,
+    "Link": 4.05,
+    "Citations": 69.59,
+    "Notability criteria": 43.24,
+    "Notability criteria notes": 66.22,
+    "Parameters": 64.19,
+    "Parameters notes": 58.11,
+    "Training compute (FLOP)": 66.22,
+    "Training compute notes": 52.03,
+    "Training dataset size (total)": 74.32,
+    "Dataset size notes": 73.65,
+    "Training time (hours)": 93.92,
+    "Training time notes": 91.22,
+    "Training hardware": 79.05,
+    "Approach": 83.11,
+    "Confidence": 0.0,
+    "Abstract": 22.3,
+    "Epochs": 87.84,
+    "WikiText and Penn Treebank data": 94.59,
+    "Model accessibility": 10.81,
+    "Country (of organization)": 0.0,
+    "Base model": 83.78,
+    "Finetune compute (FLOP)": 97.97,
+    "Finetune compute notes": 92.57,
+    "Hardware quantity": 91.22,
+    "Hardware utilization (MFU)": 97.97,
+    "Last modified": 0.0,
+    "Training cloud compute vendor": 92.57,
+    "Training data center": 100.0,
+    "Archived links": 97.97,
+    "Batch size": 91.22,
+    "Batch size notes": 91.22,
+    "Organization categorization": 0.0,
+    "Foundation model": 89.86,
+    "Training compute lower bound": 99.32,
+    "Training compute upper bound": 97.3,
+    "Training chip-hours": 95.95,
+    "Training code accessibility": 14.86,
+    "Accessibility notes": 70.27,
+    "Possibly over 1e23 FLOP": 54.73,
+    "Training compute cost (2023 USD)": 89.19,
+    "Utilization notes": 97.97,
+    "Numerical format": 94.59,
+    "Frontier model": 86.49,
+    "Training power draw (W)": 91.22,
+    "Training compute estimation method": 63.51,
+    "Hugging Face developer id": 100.0,
+    "Post-training compute (FLOP)": 100.0,
+    "Post-training compute notes": 100.0,
+    "Hardware utilization (HFU)": 100.0,
+    "Open model weights?": 10.81
+  },
+  "top20": [
+    {
+      "Model": "GPT-4o",
+      "Organization": "OpenAI",
+      "Publication date": "2024-05-13 0:00:00",
+      "capability_score": 100.0,
+      "capability_rank": 1
+    },
+    {
+      "Model": "GPT-4o (Mar 2025)",
+      "Organization": "OpenAI",
+      "Publication date": "2025-03-27 0:00:00",
+      "capability_score": 100.0,
+      "capability_rank": 1
+    },
+    {
+      "Model": "GPT-4o (Jan 2025)",
+      "Organization": "OpenAI",
+      "Publication date": "2025-01-29 0:00:00",
+      "capability_score": 100.0,
+      "capability_rank": 1
+    },
+    {
+      "Model": "GPT-4o (Nov 2024)",
+      "Organization": "OpenAI",
+      "Publication date": "2024-11-20 0:00:00",
+      "capability_score": 100.0,
+      "capability_rank": 1
+    },
+    {
+      "Model": "GPT-4o (Aug 2024)",
+      "Organization": "OpenAI",
+      "Publication date": "2024-08-06 0:00:00",
+      "capability_score": 100.0,
+      "capability_rank": 1
+    },
+    {
+      "Model": "GPT-4 Turbo (Nov 2023)",
+      "Organization": "OpenAI",
+      "Publication date": "2023-11-06 0:00:00",
+      "capability_score": 95.4545,
+      "capability_rank": 6
+    },
+    {
+      "Model": "GPT-4 Turbo (Apr 2024)",
+      "Organization": "OpenAI",
+      "Publication date": "2024-04-09 0:00:00",
+      "capability_score": 95.4545,
+      "capability_rank": 6
+    },
+    {
+      "Model": "GPT-4.5",
+      "Organization": "OpenAI",
+      "Publication date": "2025-02-27 0:00:00",
+      "capability_score": 94.1667,
+      "capability_rank": 8
+    },
+    {
+      "Model": "Claude 3.5 Sonnet",
+      "Organization": "Anthropic",
+      "Publication date": "2024-06-20 0:00:00",
+      "capability_score": 90.0646,
+      "capability_rank": 9
+    },
+    {
+      "Model": "GPT-4 (Mar 2023)",
+      "Organization": "OpenAI",
+      "Publication date": "2023-03-15 0:00:00",
+      "capability_score": 89.9832,
+      "capability_rank": 10
+    },
+    {
+      "Model": "GPT-4 (Jun 2023)",
+      "Organization": "OpenAI",
+      "Publication date": "2023-03-15 0:00:00",
+      "capability_score": 89.9832,
+      "capability_rank": 10
+    },
+    {
+      "Model": "Claude 3 Opus",
+      "Organization": "Anthropic",
+      "Publication date": "2024-03-04 0:00:00",
+      "capability_score": 82.5758,
+      "capability_rank": 12
+    },
+    {
+      "Model": "Claude 3.7 Sonnet",
+      "Organization": "Anthropic",
+      "Publication date": "2025-02-24 0:00:00",
+      "capability_score": 81.6667,
+      "capability_rank": 13
+    },
+    {
+      "Model": "GPT-4.1",
+      "Organization": "OpenAI",
+      "Publication date": "2025-04-14 0:00:00",
+      "capability_score": 75.0,
+      "capability_rank": 14
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "Organization": "OpenAI",
+      "Publication date": "2025-04-14 0:00:00",
+      "capability_score": 75.0,
+      "capability_rank": 14
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "Organization": "OpenAI",
+      "Publication date": "2025-04-14 0:00:00",
+      "capability_score": 75.0,
+      "capability_rank": 14
+    },
+    {
+      "Model": "Claude Opus 4.6",
+      "Organization": "Anthropic",
+      "Publication date": "2026-02-05 0:00:00",
+      "capability_score": 71.2121,
+      "capability_rank": 17
+    },
+    {
+      "Model": "o4-mini",
+      "Organization": "OpenAI",
+      "Publication date": "2025-04-16 0:00:00",
+      "capability_score": 71.2121,
+      "capability_rank": 17
+    },
+    {
+      "Model": "Claude Opus 4.5",
+      "Organization": "Anthropic",
+      "Publication date": "2025-11-24 0:00:00",
+      "capability_score": 71.2121,
+      "capability_rank": 17
+    },
+    {
+      "Model": "Claude Sonnet 4.6",
+      "Organization": "Anthropic",
+      "Publication date": "2026-02-17 0:00:00",
+      "capability_score": 71.2121,
+      "capability_rank": 17
+    }
+  ],
+  "bottom20": [
+    {
+      "Model": "SearchGPT",
+      "Organization": "OpenAI",
+      "Publication date": "2024-07-25 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "GPT-5.1-Codex-Max",
+      "Organization": "OpenAI",
+      "Publication date": "2025-11-19 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "o3-pro",
+      "Organization": "OpenAI",
+      "Publication date": "2025-06-10 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "codex-1",
+      "Organization": "OpenAI",
+      "Publication date": "2025-05-16 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "codex-mini",
+      "Organization": "OpenAI",
+      "Publication date": "2025-05-16 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "CriticGPT",
+      "Organization": "OpenAI",
+      "Publication date": "2024-06-27 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "text-embedding-3-small",
+      "Organization": "OpenAI",
+      "Publication date": "2024-01-25 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "text-embedding-3-large",
+      "Organization": "OpenAI",
+      "Publication date": "2024-01-25 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "babbage-002",
+      "Organization": "OpenAI",
+      "Publication date": "2024-01-04 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "text-embedding-ada-002",
+      "Organization": "OpenAI",
+      "Publication date": "2022-12-15 0:00:00",
+      "capability_score": 0.0,
+      "capability_rank": 139
+    },
+    {
+      "Model": "tts-1",
+      "Organization": "OpenAI",
+      "Publication date": "2023-11-09 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "GPT-5.4 Nano",
+      "Organization": "OpenAI",
+      "Publication date": "2026-03-17 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "Claude Gov",
+      "Organization": "Anthropic",
+      "Publication date": "2025-06-05 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "GPT\u20115-Codex",
+      "Organization": "OpenAI",
+      "Publication date": "2025-09-15 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "tts-1-hd",
+      "Organization": "OpenAI",
+      "Publication date": "2023-11-09 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "GPT-5.4 Mini",
+      "Organization": "OpenAI",
+      "Publication date": "2026-03-17 0:00:00",
+      "capability_score": 2.2727,
+      "capability_rank": 133
+    },
+    {
+      "Model": "Sparse Transformer (Enwik8)",
+      "Organization": "OpenAI",
+      "Publication date": "2019-04-23 0:00:00",
+      "capability_score": 3.6027,
+      "capability_rank": 132
+    },
+    {
+      "Model": "GPT-4b micro",
+      "Organization": "OpenAI,Retro Biosciences",
+      "Publication date": "2025-01-17 0:00:00",
+      "capability_score": 4.5455,
+      "capability_rank": 131
+    },
+    {
+      "Model": "Dexterous In-Hand Manipulation [control policy]",
+      "Organization": "OpenAI",
+      "Publication date": "2018-08-01 0:00:00",
+      "capability_score": 4.9096,
+      "capability_rank": 130
+    },
+    {
+      "Model": "Claude Haiku 4.5",
+      "Organization": "Anthropic",
+      "Publication date": "2025-10-15 0:00:00",
+      "capability_score": 6.8182,
+      "capability_rank": 129
+    }
+  ],
+  "distribution": {
+    "mean": 38.25,
+    "median": 31.62,
+    "std": 26.81,
+    "p10": 2.27,
+    "p25": 19.6,
+    "p50": 31.62,
+    "p75": 55.3,
+    "p90": 75.0
+  },
+  "avg_by_year": {
+    "2014": 10.0,
+    "2016": 18.18,
+    "2017": 20.58,
+    "2018": 11.3,
+    "2019": 20.41,
+    "2020": 31.39,
+    "2021": 32.43,
+    "2022": 32.25,
+    "2023": 45.17,
+    "2024": 49.55,
+    "2025": 42.84,
+    "2026": 39.46
+  },
+  "avg_by_company": [
+    {
+      "company_bucket": "Anthropic",
+      "count": 23,
+      "mean": 49.66
+    },
+    {
+      "company_bucket": "OpenAI",
+      "count": 125,
+      "mean": 36.15
+    }
+  ]
+}

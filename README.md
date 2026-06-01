@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The AI Ripple Effect
 
-## Getting Started
+An editorial interactive data storytelling website about AI model releases, job-market trends, and media narratives from 2020–2026.
 
-First, run the development server:
+## Tech stack
+
+- [Next.js](https://nextjs.org/) (App Router)
+- TypeScript
+- Tailwind CSS
+- [Framer Motion](https://www.framer.com/motion/)
+- [D3](https://d3js.org/) (for upcoming visualizations)
+- Google Fonts: Instrument Serif & Manrope
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command              | Description                              |
+| -------------------- | ---------------------------------------- |
+| `npm run dev`        | Start development server                 |
+| `npm run build`      | Production build                         |
+| `npm run start`      | Serve production build                   |
+| `npm run lint`       | Run ESLint                               |
+| `npm run process:jobs` | Process Indeed job posting CSVs        |
+| `npm run process:media` | Process media narrative master CSV    |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/              # App Router pages and global styles
+├── components/       # Shared UI components
+├── sections/         # Page sections (hero, story blocks)
+└── lib/
+    └── data/         # Dataset loaders and types
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+public/
+└── data/             # Static JSON/CSV datasets
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+### Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Push to GitHub and import the repository in [Vercel](https://vercel.com/new). No extra configuration is required — Next.js is detected automatically.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### GitHub
+
+```bash
+git remote add origin git@github.com:<your-org>/ai-ripple-effect.git
+git push -u origin main
+```
+
+## Data
+
+- **Models:** `data/processed/model_release_visualization.csv` (see `docs/model_capability_methodology.md`)
+- **Jobs:** Indeed sector CSVs → `npm run process:jobs` (see `docs/job_posting_data.md`)
+- **Media:** `ai_jobs_master_dataset.csv` → `npm run process:media` (see `docs/media_narratives_data.md`)
+
+Processed files are copied to `public/data/` where needed for static serving.

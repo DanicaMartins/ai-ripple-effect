@@ -1,0 +1,93 @@
+frame_id,ai_term,work_term,count,share_of_frame
+job_loss,ai,layoffs,140,0.265152
+job_loss,ai,job,62,0.117424
+job_loss,ai,job cuts,50,0.094697
+job_loss,ai,companies,36,0.068182
+job_loss,microsoft,layoffs,29,0.054924
+job_loss,microsoft,lays off,22,0.041667
+job_loss,ai,workers,21,0.039773
+job_loss,microsoft,workers,20,0.037879
+job_loss,microsoft,job,20,0.037879
+job_loss,ai,lays off,19,0.035985
+job_loss,microsoft,job cuts,19,0.035985
+job_loss,intel,layoffs,18,0.034091
+hiring,ai,hiring,93,0.508197
+hiring,ai,talent,35,0.191257
+hiring,ai,job,23,0.125683
+hiring,ai,jobs,21,0.114754
+hiring,ibm,hiring,15,0.081967
+hiring,ai,companies,14,0.076503
+hiring,ai,recruit,13,0.071038
+hiring,intel,hiring,9,0.049180
+hiring,artificial intelligence,hiring,8,0.043716
+hiring,ai,recruiting,8,0.043716
+hiring,ibm,jobs,8,0.043716
+hiring,ai,skills,8,0.043716
+skills,ai,skills,100,0.684932
+skills,ai,work,12,0.082192
+skills,ai,job,12,0.082192
+skills,ai,career,8,0.054795
+skills,ai,workforce,7,0.047945
+skills,ai,reskilling,7,0.047945
+skills,ai,jobs,7,0.047945
+skills,intel,skills,6,0.041096
+skills,ai,workers,6,0.041096
+skills,generative ai,skills,6,0.041096
+skills,generative,skills,6,0.041096
+skills,artificial intelligence,skills,5,0.034247
+productivity,automation,jobs,39,0.220339
+productivity,ai,productivity,32,0.180791
+productivity,ai,jobs,29,0.163842
+productivity,ai,workers,17,0.096045
+productivity,automation,workers,12,0.067797
+productivity,automation,job,12,0.067797
+productivity,automation,business,11,0.062147
+productivity,automation,work,9,0.050847
+productivity,automation,workplace,7,0.039548
+productivity,automation,employee,6,0.033898
+productivity,ai,workforce,5,0.028249
+productivity,generative,productivity,5,0.028249
+policy,artificial intelligence,employment,2,0.250000
+policy,intel,employment,2,0.250000
+policy,artificial intelligence,union,1,0.125000
+policy,intel,union,1,0.125000
+policy,ai,corporate,1,0.125000
+policy,ai,workplace,1,0.125000
+policy,chatgpt,job,1,0.125000
+policy,ai,job,1,0.125000
+ai_industry,ai,jobs,41,0.101485
+ai_industry,microsoft,jobs,35,0.086634
+ai_industry,intel,jobs,34,0.084158
+ai_industry,artificial intelligence,jobs,33,0.081683
+ai_industry,ibm,jobs,19,0.047030
+ai_industry,intel,companies,18,0.044554
+ai_industry,microsoft,workforce,18,0.044554
+ai_industry,intel,business,16,0.039604
+ai_industry,artificial intelligence,companies,15,0.037129
+ai_industry,ai,companies,15,0.037129
+ai_industry,artificial intelligence,corporate,15,0.037129
+ai_industry,intel,corporate,15,0.037129
+future_work,ai,jobs,355,0.389254
+future_work,ai,job,223,0.244518
+future_work,ai,workers,185,0.202851
+future_work,ai,workforce,100,0.109649
+future_work,ai,workplace,59,0.064693
+future_work,ai,work,45,0.049342
+future_work,ai,companies,40,0.043860
+future_work,ai,job market,27,0.029605
+future_work,chatgpt,job,21,0.023026
+future_work,ai,lay off,17,0.018640
+future_work,ai,future of work,16,0.017544
+future_work,chatgpt,jobs,16,0.017544
+other,ai,work,79,0.150190
+other,ai,employee,59,0.112167
+other,ai,business,54,0.102662
+other,ai,companies,53,0.100760
+other,ai,employees,47,0.089354
+other,ai,career,20,0.038023
+other,ai,staff,20,0.038023
+other,ai,company,17,0.032319
+other,ai,employment,14,0.026616
+other,chatgpt,work,13,0.024715
+other,ai,worker,9,0.017110
+other,ai,corporate,8,0.015209

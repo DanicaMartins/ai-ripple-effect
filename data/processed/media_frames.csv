@@ -1,0 +1,33 @@
+frame_id,frame_label,period,count,share,peak_month
+job_loss,Job Loss / Displacement,all,528,0.183079,2026-05
+hiring,Hiring / Recruiting,all,183,0.063454,2020-01
+skills,Skills / Reskilling,all,146,0.050624,2023-04
+productivity,Productivity / Efficiency,all,177,0.061373,2026-01
+policy,Policy / Regulation,all,8,0.002774,2020-02
+ai_industry,AI Industry,all,404,0.140083,2026-04
+future_work,Future of Work,all,912,0.316227,2026-05
+other,Other,all,526,0.182386,2023-07
+job_loss,Job Loss / Displacement,2020-2022,57,0.094215,2022-11
+hiring,Hiring / Recruiting,2020-2022,73,0.120661,2020-01
+skills,Skills / Reskilling,2020-2022,30,0.049587,2022-12
+productivity,Productivity / Efficiency,2020-2022,86,0.142149,2021-09
+policy,Policy / Regulation,2020-2022,3,0.004959,2020-02
+ai_industry,AI Industry,2020-2022,176,0.290909,2020-05
+future_work,Future of Work,2020-2022,87,0.143802,2020-01
+other,Other,2020-2022,93,0.153719,2022-11
+job_loss,Job Loss / Displacement,2023-2024,115,0.106383,2023-01
+hiring,Hiring / Recruiting,2023-2024,66,0.061055,2023-05
+skills,Skills / Reskilling,2023-2024,66,0.061055,2023-04
+productivity,Productivity / Efficiency,2023-2024,46,0.042553,2023-07
+policy,Policy / Regulation,2023-2024,4,0.003700,2023-07
+ai_industry,AI Industry,2023-2024,129,0.119334,2023-05
+future_work,Future of Work,2023-2024,360,0.333025,2023-05
+other,Other,2023-2024,295,0.272895,2023-07
+job_loss,Job Loss / Displacement,2025-2026,356,0.297162,2026-05
+hiring,Hiring / Recruiting,2025-2026,44,0.036728,2026-01
+skills,Skills / Reskilling,2025-2026,50,0.041736,2025-09
+productivity,Productivity / Efficiency,2025-2026,45,0.037563,2026-01
+policy,Policy / Regulation,2025-2026,1,0.000835,2025-10
+ai_industry,AI Industry,2025-2026,99,0.082638,2026-04
+future_work,Future of Work,2025-2026,465,0.388147,2026-05
+other,Other,2025-2026,138,0.115192,2026-01

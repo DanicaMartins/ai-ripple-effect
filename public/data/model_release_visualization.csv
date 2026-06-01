@@ -1,0 +1,143 @@
+model_name,organization,release_date,release_year,capability_score,capability_rank,tasks,frontier_model
+Anthropic LM 175B,Anthropic,2023-02-15,2023,58.75,34,"[""Language modeling/generation"", ""Question answering""]",0
+Claude,Anthropic,2023-03-14,2023,29.5455,78,"[""Language modeling"", ""Chat"", ""Language modeling/generation"", ""Question answering""]",0
+Anthropic LM 52B,Anthropic,2023-04-12,2023,53.0705,45,"[""Language modeling/generation"", ""Question answering""]",0
+Claude 1.3,Anthropic,2023-04-18,2023,25.0,94,"[""Language modeling"", ""Chat""]",0
+Claude 2,Anthropic,2023-07-11,2023,67.6299,25,"[""Language modeling"", ""Chat"", ""Language modeling/generation"", ""Question answering""]",1
+Claude Instant,Anthropic,2023-08-09,2023,25.0,94,"[""Language modeling"", ""Chat""]",0
+Claude 2.1,Anthropic,2023-11-21,2023,29.5455,78,"[""Language modeling"", ""Chat"", ""Language modeling/generation"", ""Question answering""]",0
+Claude 3 Haiku,Anthropic,2024-03-04,2024,29.5455,78,"[""Chat"", ""Code generation"", ""Language modeling/generation"", ""Question answering""]",0
+Claude 3 Opus,Anthropic,2024-03-04,2024,82.5758,12,"[""Chat"", ""Image captioning"", ""Code generation"", ""Language modeling/generation""]",1
+Claude 3 Sonnet,Anthropic,2024-03-04,2024,59.8485,32,"[""Chat"", ""Image captioning"", ""Code generation"", ""Language modeling/generation""]",0
+Claude 3.5 Sonnet,Anthropic,2024-06-20,2024,90.0646,9,"[""Chat"", ""Image captioning"", ""Code generation"", ""Language modeling/generation""]",1
+Claude 3.5 Haiku,Anthropic,2024-10-22,2024,29.5455,78,"[""Chat"", ""Code generation"", ""Language modeling/generation"", ""Question answering""]",0
+Claude 3.7 Sonnet,Anthropic,2025-02-24,2025,81.6667,13,"[""Language modeling/generation"", ""Question answering"", ""Code generation"", ""Quantitative reasoning"", ""Translation"", ""Instruction interpretation"", ""Visual question answering""]",0
+Claude Opus 4,Anthropic,2025-05-22,2025,71.2121,17,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Search"", ""Visual question answering"", ""Translation"", ""Image captioning"", ""Instruction interpretation"", ""Mathematical reasoning"", ""Visual puzzles"", ""Code autocompletion"", ""Chat"", ""Character recognition (OCR)"", ""Language modeling"", ""Language generation"", ""Text autocompletion"", ""Retrieval-augmented generation"", ""System control""]",0
+Claude Sonnet 4,Anthropic,2025-05-22,2025,71.2121,17,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Search"", ""Visual question answering"", ""Translation"", ""Image captioning"", ""Instruction interpretation"", ""Mathematical reasoning"", ""Visual puzzles"", ""Code autocompletion"", ""Chat"", ""Character recognition (OCR)"", ""Language modeling"", ""Language generation"", ""Text autocompletion"", ""Retrieval-augmented generation"", ""System control""]",0
+Claude Gov,Anthropic,2025-06-05,2025,2.2727,133,"[""Language modeling/generation"", ""Question answering""]",0
+Claude Opus 4.1,Anthropic,2025-08-05,2025,46.2121,53,"[""Language modeling/generation"", ""Question answering"", ""System control"", ""Code generation"", ""Search"", ""Quantitative reasoning"", ""Mathematical reasoning"", ""Visual question answering""]",0
+Claude Sonnet 4.5,Anthropic,2025-09-29,2025,43.9394,55,"[""Language modeling/generation"", ""Code generation"", ""System control"", ""Question answering"", ""Quantitative reasoning"", ""Mathematical reasoning"", ""Visual question answering""]",0
+Claude Haiku 4.5,Anthropic,2025-10-15,2025,6.8182,129,"[""Chat"", ""Code generation"", ""Language modeling/generation"", ""Question answering""]",0
+Claude Opus 4.5,Anthropic,2025-11-24,2025,71.2121,17,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Search"", ""Visual question answering"", ""Translation"", ""Image captioning"", ""Instruction interpretation"", ""Mathematical reasoning"", ""Visual puzzles"", ""Code autocompletion"", ""Chat"", ""Character recognition (OCR)"", ""Language modeling"", ""Language generation"", ""Text autocompletion"", ""Retrieval-augmented generation"", ""System control""]",0
+Claude Opus 4.6,Anthropic,2026-02-05,2026,71.2121,17,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Search"", ""Visual question answering"", ""Translation"", ""Image captioning"", ""Instruction interpretation"", ""Mathematical reasoning"", ""Visual puzzles"", ""Code autocompletion"", ""Chat"", ""Character recognition (OCR)"", ""Language modeling"", ""Language generation"", ""Text autocompletion"", ""Retrieval-augmented generation"", ""System control""]",0
+Claude Sonnet 4.6,Anthropic,2026-02-17,2026,71.2121,17,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Search"", ""Visual question answering"", ""Translation"", ""Image captioning"", ""Instruction interpretation"", ""Mathematical reasoning"", ""Visual puzzles"", ""Code autocompletion"", ""Chat"", ""Character recognition (OCR)"", ""Language modeling"", ""Language generation"", ""Text autocompletion"", ""Retrieval-augmented generation"", ""System control""]",0
+Claude Opus 4.7,Anthropic,2026-04-16,2026,25.0,94,"[""Question answering"", ""Language modeling/generation""]",0
+GPT3-6.7B (rerun of original),"Microsoft,OpenAI",2020-05-28,2020,28.2511,87,"[""Language modeling/generation""]",0
+GPT3-6.7B + muP,"Microsoft,OpenAI",2022-03-07,2022,28.3149,86,"[""Language modeling/generation""]",0
+GAN-Advancer,OpenAI,2016-12-05,2016,18.1818,113,"[""Image classification""]",0
+PixelCNN++,OpenAI,2017-01-19,2017,18.1818,113,"[""Image generation""]",0
+OpenAI TI7 DOTA 1v1,OpenAI,2017-08-11,2017,25.3738,91,"[""Dota 2""]",1
+GPT-1,OpenAI,2018-06-01,2018,10.7954,125,"[""Question answering"", ""Text classification"", ""Language modeling""]",0
+Glow (Celeba HQ),OpenAI,2018-07-10,2018,18.1818,113,"[""Image generation""]",0
+Dexterous In-Hand Manipulation [control policy],OpenAI,2018-08-01,2018,4.9096,130,"[""Robotic manipulation""]",0
+GPT-2 (774M),OpenAI,2019-02-14,2019,32.0821,74,"[""Language modeling/generation""]",1
+Sparse Transformer (ImageNet),OpenAI,2019-04-23,2019,23.7423,101,"[""Image generation""]",0
+MuseNet,OpenAI,2019-04-25,2019,27.0231,89,"[""Audio generation""]",0
+Hide and Seek,OpenAI,2019-09-17,2019,9.8782,127,"[""Hide and seek""]",0
+Rubik's cube ADR robot,OpenAI,2019-10-15,2019,8.9773,128,"[""Robotic manipulation""]",0
+OpenAI Five,OpenAI,2019-12-13,2019,37.1665,64,"[""Dota 2""]",1
+OpenAI Five Rerun,OpenAI,2019-12-13,2019,20.1966,110,"[""Dota 2""]",0
+GPT-3 175B (davinci),OpenAI,2020-05-28,2020,62.5095,30,"[""Text autocompletion"", ""Language modeling/generation""]",1
+iGPT-L,OpenAI,2020-06-17,2020,32.5324,73,"[""Image completion""]",0
+iGPT-XL,OpenAI,2020-06-17,2020,49.5997,48,"[""Image completion""]",1
+GPT-3 13B,OpenAI,2020-06-22,2020,31.1649,75,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 2.7B,OpenAI,2020-06-22,2020,27.1415,88,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 6.7B,OpenAI,2020-06-22,2020,29.4917,83,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 Large,OpenAI,2020-06-22,2020,23.9589,100,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 Medium,OpenAI,2020-06-22,2020,22.0245,106,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 Small,OpenAI,2020-06-22,2020,19.3561,112,"[""Text autocompletion"", ""Language modeling/generation""]",0
+GPT-3 XL,OpenAI,2020-06-22,2020,25.3665,92,"[""Text autocompletion"", ""Language modeling/generation""]",0
+CLIP (ViT L/14@336px),OpenAI,2021-01-05,2021,37.3178,63,"[""Zero-shot image classification"", ""Character recognition (OCR)"", ""Video description""]",0
+DALL-E,OpenAI,2021-01-05,2021,41.8464,58,"[""Text-to-image"", ""Image generation""]",0
+Very Deep VAEs (ImageNet-64),OpenAI,2021-03-16,2021,24.8657,97,"[""Image generation"", ""Image representation""]",0
+ADM,OpenAI,2021-05-11,2021,38.8794,61,"[""Image generation"", ""Text-to-image""]",0
+GPT2-Large+LHOPT,OpenAI,2021-06-02,2021,13.3977,124,"[""Language modeling/generation""]",0
+Codex,OpenAI,2021-07-07,2021,28.6472,85,"[""Code autocompletion""]",0
+GLIDE,OpenAI,2021-12-20,2021,43.7448,56,"[""Image generation"", ""Text-to-image""]",0
+InstructGPT 1.3B,OpenAI,2022-01-27,2022,22.0563,105,"[""Language modeling/generation""]",0
+InstructGPT 175B,OpenAI,2022-01-27,2022,37.9926,62,"[""Language modeling/generation""]",0
+InstructGPT 350M,OpenAI,2022-01-27,2022,15.9152,122,"[""Language modeling/generation""]",0
+InstructGPT 6B,OpenAI,2022-01-27,2022,29.214,84,"[""Language modeling/generation""]",0
+Statement Curriculum Learning,OpenAI,2022-03-02,2022,32.6485,67,"[""Automated theorem proving"", ""Language modeling/generation"", ""Question answering"", ""Mathematical reasoning""]",0
+"GPT-3.5 (davinci-002)
+",OpenAI,2022-03-15,2022,62.6774,29,"[""Language modeling""]",1
+DALL·E 2,OpenAI,2022-04-06,2022,53.5104,44,"[""Text-to-image"", ""Image generation""]",0
+WebGPT,OpenAI,2022-07-01,2022,47.5,52,"[""Language modeling/generation"", ""Question answering"", ""Search""]",0
+Whisper,OpenAI,2022-09-21,2022,20.704,107,"[""Speech recognition (ASR)""]",0
+Whisper v2,OpenAI,2022-12-05,2022,36.4325,65,"[""Speech recognition (ASR)""]",0
+text-embedding-ada-002,OpenAI,2022-12-15,2022,0.0,139,"[""Language modeling""]",0
+Operator,OpenAI,2023-01-23,2023,60.6061,31,"[""Language modeling/generation"", ""Question answering"", ""System control"", ""Code generation"", ""Instruction interpretation"", ""Search"", ""Quantitative reasoning""]",0
+Consistency Model (CIFAR-10),OpenAI,2023-03-02,2023,18.1818,113,"[""Image generation""]",0
+GPT-4 (Mar 2023),OpenAI,2023-03-15,2023,89.9832,10,"[""Language modeling"", ""Language modeling/generation"", ""Question answering"", ""Visual question answering""]",1
+GPT-3.5 Turbo,OpenAI,2023-06-13,2023,49.8487,46,"[""Language modeling/generation"", ""Question answering"", ""Chat""]",0
+GPT-4V,OpenAI,2023-09-25,2023,55.303,35,"[""Language modeling"", ""Visual question answering""]",0
+GPT-3.5 Turbo Instruct,OpenAI,2023-09-28,2023,49.8487,46,"[""Language modeling/generation"", ""Question answering"", ""Chat""]",0
+DALL·E 3,OpenAI,2023-10-19,2023,43.1818,57,"[""Image generation"", ""Text-to-image""]",0
+Consistency Decoder,OpenAI,2023-11-06,2023,18.1818,113,"[""Image generation""]",0
+GPT-4 Turbo (Nov 2023),OpenAI,2023-11-06,2023,95.4545,6,"[""Chat"", ""Language modeling/generation"", ""Image generation"", ""Speech synthesis"", ""Table tasks"", ""Visual question answering"", ""Image captioning""]",1
+Whisper v3,OpenAI,2023-11-06,2023,39.7938,59,"[""Speech recognition (ASR)""]",0
+tts-1,OpenAI,2023-11-09,2023,2.2727,133,"[""Text-to-speech (TTS)"", ""Speech synthesis""]",0
+tts-1-hd,OpenAI,2023-11-09,2023,2.2727,133,"[""Text-to-speech (TTS)"", ""Speech synthesis""]",0
+babbage-002,OpenAI,2024-01-04,2024,0.0,139,"[""Language modeling""]",0
+text-embedding-3-large,OpenAI,2024-01-25,2024,0.0,139,"[""Language modeling""]",0
+text-embedding-3-small,OpenAI,2024-01-25,2024,0.0,139,"[""Language modeling""]",0
+Sora,OpenAI,2024-02-15,2024,53.7879,43,"[""Video generation"", ""Text-to-video"", ""Image-to-video"", ""Video-to-video""]",0
+Voice Engine,OpenAI,2024-03-29,2024,24.2424,98,"[""Audio generation""]",0
+GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,2024,95.4545,6,"[""Chat"", ""Language modeling/generation"", ""Image generation"", ""Speech synthesis"", ""Table tasks"", ""Visual question answering"", ""Image captioning""]",1
+GPT-4o,OpenAI,2024-05-13,2024,100.0,1,"[""Chat"", ""Image generation"", ""Audio generation"", ""Vision-language generation"", ""Table tasks"", ""Language modeling/generation"", ""Question answering"", ""Speech recognition (ASR)"", ""Speech-to-text""]",1
+CriticGPT,OpenAI,2024-06-27,2024,0.0,139,[],0
+GPT-4o mini,OpenAI,2024-07-18,2024,59.8485,32,"[""Chat"", ""Language modeling/generation"", ""Code generation"", ""Visual question answering""]",0
+SearchGPT,OpenAI,2024-07-25,2024,0.0,139,[],0
+GPT-4o (Aug 2024),OpenAI,2024-08-06,2024,100.0,1,"[""Chat"", ""Image generation"", ""Audio generation"", ""Vision-language generation"", ""Table tasks"", ""Language modeling/generation"", ""Question answering"", ""Speech recognition (ASR)"", ""Speech-to-text""]",1
+o1-mini,OpenAI,2024-09-12,2024,34.0909,66,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Chat"", ""Question answering"", ""Translation""]",0
+o1-preview,OpenAI,2024-09-12,2024,46.2121,53,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Chat"", ""Question answering"", ""Translation""]",0
+GPT-4o (Nov 2024),OpenAI,2024-11-20,2024,100.0,1,"[""Chat"", ""Image generation"", ""Audio generation"", ""Vision-language generation"", ""Table tasks"", ""Language modeling/generation"", ""Question answering"", ""Speech recognition (ASR)"", ""Speech-to-text""]",1
+o1,OpenAI,2024-12-05,2024,66.6667,26,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Chat"", ""Question answering"", ""Translation"", ""Mathematical reasoning""]",0
+Sora Turbo,OpenAI,2024-12-09,2024,49.2424,49,"[""Video generation"", ""Text-to-video""]",0
+o3,OpenAI,2024-12-20,2024,68.9394,24,"[""Language modeling/generation"", ""Question answering"", ""Quantitative reasoning"", ""Code generation"", ""Visual question answering"", ""Search"", ""Instruction interpretation"", ""Visual puzzles""]",0
+Computer-Using Agent (CUA),OpenAI,2025-01-23,2025,32.5758,68,"[""Instruction interpretation"", ""System control""]",0
+GPT-4o (Jan 2025),OpenAI,2025-01-29,2025,100.0,1,"[""Chat"", ""Image generation"", ""Audio generation"", ""Vision-language generation"", ""Table tasks"", ""Language modeling/generation"", ""Question answering"", ""Speech recognition (ASR)"", ""Speech-to-text""]",1
+o3-mini,OpenAI,2025-01-31,2025,29.5455,78,"[""Language modeling/generation"", ""Question answering"", ""Quantitative reasoning"", ""Code generation""]",0
+GPT-4.5,OpenAI,2025-02-27,2025,94.1667,8,"[""Language modeling/generation"", ""Question answering"", ""Quantitative reasoning"", ""Translation"", ""Visual question answering"", ""Code generation"", ""Instruction interpretation""]",1
+o1-pro,OpenAI,2025-03-19,2025,66.6667,26,"[""Code generation"", ""Language modeling/generation"", ""Quantitative reasoning"", ""Chat"", ""Question answering"", ""Translation"", ""Mathematical reasoning""]",0
+4o Image Generation,OpenAI,2025-03-25,2025,20.4545,108,"[""Image generation"", ""Text-to-image""]",0
+GPT-4o (Mar 2025),OpenAI,2025-03-27,2025,100.0,1,"[""Chat"", ""Image generation"", ""Audio generation"", ""Vision-language generation"", ""Table tasks"", ""Language modeling/generation"", ""Question answering"", ""Speech recognition (ASR)"", ""Speech-to-text""]",1
+GPT-4.1,OpenAI,2025-04-14,2025,75.0,14,"[""Language modeling/generation"", ""Code generation"", ""Question answering"", ""Quantitative reasoning"", ""Instruction interpretation"", ""System control"", ""Visual question answering"", ""Video description""]",0
+GPT-4.1 mini,OpenAI,2025-04-14,2025,75.0,14,"[""Language modeling/generation"", ""Code generation"", ""Question answering"", ""Quantitative reasoning"", ""Instruction interpretation"", ""System control"", ""Visual question answering"", ""Video description""]",0
+GPT-4.1 nano,OpenAI,2025-04-14,2025,75.0,14,"[""Language modeling/generation"", ""Code generation"", ""Question answering"", ""Quantitative reasoning"", ""Instruction interpretation"", ""System control"", ""Visual question answering"", ""Video description""]",0
+o4-mini,OpenAI,2025-04-16,2025,71.2121,17,"[""Language modeling/generation"", ""Search"", ""Question answering"", ""Quantitative reasoning"", ""Chat"", ""Translation"", ""Code generation"", ""Visual question answering"", ""Instruction interpretation"", ""Visual puzzles""]",0
+gpt-image-1,OpenAI,2025-04-23,2025,49.2424,49,"[""Image generation"", ""Text-to-image""]",0
+codex-1,OpenAI,2025-05-16,2025,0.0,139,"[""Code generation""]",0
+codex-mini,OpenAI,2025-05-16,2025,0.0,139,"[""Code generation""]",0
+o3 Operator,OpenAI,2025-05-23,2025,71.2121,17,"[""Language modeling/generation"", ""Question answering"", ""System control"", ""Code generation"", ""Instruction interpretation"", ""Search"", ""Quantitative reasoning"", ""Visual question answering"", ""Character recognition (OCR)""]",0
+o3-pro,OpenAI,2025-06-10,2025,0.0,139,[],0
+ChatGPT agent,OpenAI,2025-07-17,2025,18.1818,113,"[""Language modeling/generation"", ""Question answering"", ""Quantitative reasoning"", ""System control"", ""Table tasks"", ""Code generation"", ""Instruction interpretation"", ""Translation"", ""Search""]",0
+gpt-oss-120b,OpenAI,2025-08-05,2025,55.1082,42,"[""Language modeling/generation"", ""Question answering""]",0
+gpt-oss-20b,OpenAI,2025-08-05,2025,47.8221,51,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5,OpenAI,2025-08-07,2025,62.9167,28,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5 mini,OpenAI,2025-08-07,2025,32.5758,68,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5 nano,OpenAI,2025-08-07,2025,32.5758,68,"[""Language modeling/generation"", ""Question answering""]",0
+gpt-realtime,OpenAI,2025-08-28,2025,39.3939,60,"[""Speech recognition (ASR)"", ""Speech synthesis"", ""Visual question answering"", ""Speech-to-speech"", ""Audio question answering""]",0
+GPT‑5-Codex,OpenAI,2025-09-15,2025,2.2727,133,"[""Code generation"", ""System control""]",0
+Sora 2.0,OpenAI,2025-09-30,2025,20.4545,108,"[""Video generation"", ""Text-to-video""]",0
+GPT-5 Pro,OpenAI,2025-10-07,2025,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.1-Codex,OpenAI,2025-11-12,2025,22.7273,102,"[""Language modeling/generation""]",0
+GPT-5.1-Codex-mini,OpenAI,2025-11-12,2025,24.2424,98,"[""Language modeling/generation""]",0
+GPT-5.1,OpenAI,2025-11-13,2025,32.5758,68,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.1 Instant,OpenAI,2025-11-13,2025,32.5758,68,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.1-Codex-Max,OpenAI,2025-11-19,2025,0.0,139,"[""Language modeling/generation""]",0
+GPT-5.2,OpenAI,2025-12-11,2025,26.1364,90,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.2 Pro,OpenAI,2025-12-11,2025,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.2 Codex,OpenAI,2025-12-18,2025,22.7273,102,"[""Language modeling/generation""]",0
+GPT-5.3 Codex,OpenAI,2026-02-05,2026,22.7273,102,"[""Language modeling/generation""]",0
+GPT-5.4,OpenAI,2026-03-05,2026,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.4 Pro,OpenAI,2026-03-05,2026,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.4 Mini,OpenAI,2026-03-17,2026,2.2727,133,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.4 Nano,OpenAI,2026-03-17,2026,2.2727,133,"[""Language modeling/generation"", ""Question answering""]",0
+GPT Image 2,OpenAI,2026-04-21,2026,18.1818,113,"[""Image generation""]",0
+GPT-5.5,OpenAI,2026-04-23,2026,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-5.5 Pro,OpenAI,2026-04-23,2026,55.303,35,"[""Language modeling/generation"", ""Question answering""]",0
+GPT-4b micro,"OpenAI,Retro Biosciences",2025-01-17,2025,4.5455,131,"[""Protein generation"", ""Proteins"", ""Protein or nucleotide language model (pLM/nLM)""]",0
+Go-explore,"Uber AI,OpenAI",2020-04-27,2020,25.2619,93,"[""Atari""]",0
+ADAM (CIFAR-10),"University of Amsterdam,OpenAI,University of Toronto",2014-12-22,2014,10.0,126,"[""Image classification""]",0
+Variational Lossy Autoencoder (VLAE) MNIST,"University of California (UC) Berkeley,OpenAI",2017-03-04,2017,18.1818,113,"[""Image representation""]",0

@@ -1,26 +1,197 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Surfaces */
+  --background: #faf9f7;
+  --foreground: #111111;
+  --surface: #ffffff;
+  --surface-muted: #f3f1ee;
+
+  /* Text */
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+
+  /* Accent & borders */
+  --accent: #111111;
+  --accent-muted: #666666;
+  --border: #eeeeee;
+  --border-subtle: #f5f5f5;
+
+  /* Glyph accents */
+  --glyph-charcoal: #2a2a2a;
+  --glyph-grey: #b0b0b0;
+  --glyph-blue: #3a5c76;
+  --glyph-orange: #84583a;
+
+  /* Layout */
+  --nav-height: 5rem;
+  --content-max: 76rem;
+  --editorial-max: 32rem;
+
+  /* Typography scale */
+  --chart-label-size: 0.625rem;
+  --chapter-title-size: clamp(1.35rem, 1.8vw, 1.75rem);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-muted: var(--accent-muted);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--text-primary) 12%, transparent);
+  color: var(--text-primary);
+}
+
+.font-serif {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-sans {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.section-shell {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: var(--content-max);
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.viz-canvas {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 64rem) {
+  .viz-canvas {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.viz-chart-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.viz-chart-panel {
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1rem 1rem 0.75rem;
+}
+
+.viz-chart-panel-title {
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+@media (min-width: 48rem) {
+  .section-shell {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .section-shell {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+.chapter-title {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+  font-size: var(--chapter-title-size);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+/* Stacked scroll chapters: later sections slide over earlier pinned layers */
+.story-stack-layer {
+  position: relative;
+}
+
+.story-stack-cover {
+  position: relative;
+  z-index: 30;
+  background: var(--surface);
+  box-shadow:
+    0 -1px 0 var(--border),
+    0 -32px 64px -24px rgba(0, 0, 0, 0.08);
+}
+
+.timeline-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--text-muted) 50%, transparent)
+    transparent;
+}
+
+.timeline-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text-muted) 45%, transparent);
+  border-radius: 999px;
+}
+
+.timeline-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.timeline-scrollbar-track {
+  height: 10px;
+  scrollbar-width: auto;
+}
+
+.timeline-scrollbar-track::-webkit-scrollbar {
+  height: 10px;
+}
+
+.timeline-scrollbar-track::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text-muted) 55%, transparent);
+  border-radius: 999px;
+}
+
+.timeline-scrollbar-track::-webkit-scrollbar-track {
+  background: color-mix(in srgb, var(--border) 80%, transparent);
+  border-radius: 999px;
 }
